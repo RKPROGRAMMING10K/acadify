@@ -1,0 +1,20 @@
+# Bulk Grade Upload Template
+# Exam: Mathematics Mid-Term Exam
+# Maximum Marks: 100
+# Generated: 2025-08-28T10:30:00.000
+# Instructions:
+# 1. Fill in the Obtained Marks column
+# 2. Grade will be auto-calculated (leave blank)
+# 3. Save and upload this file
+#
+Roll Number,Student Name,Obtained Marks,Grade
+2021001,John Doe,85,
+2021002,Jane Smith,92,
+2021003,Bob Wilson,78,
+2021004,Alice Johnson,88,
+2021005,Charlie Brown,76,
+2021006,Diana Ross,94,
+2021007,Eric Johnson,82,
+2021008,Fiona Green,89,
+2021009,George Miller,77,
+2021010,Helen Davis,91,
